@@ -1,4 +1,3 @@
-# Requirements
 1. Initial connection to local network through nic and identify the IP address
 2. Open web browser and point to the RPI showing Camera and Settings tabs
 3. Use Settings tab to set WiFi settings
